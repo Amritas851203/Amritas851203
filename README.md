@@ -130,11 +130,7 @@ Open To:   SDE Roles · Internships · Collaborations
 
 ---
 
-## 🚀 Featured Projects
 
-<table width="100%" border="0" cellspacing="10" cellpadding="0">
-<tr>
-<td width="49%" valign="top" bgcolor="#0d0722" style="border: 1.5px solid #4a2080; border-radius: 14px; padding: 20px;">
 
 **📈 Real-Time Stock Screener**
 
